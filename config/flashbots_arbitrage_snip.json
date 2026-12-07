@@ -1,0 +1,7 @@
+{
+  "package": "flashbots-arbitrage-sniper-studio",
+  "target": "Flashbots Arbitrage Bot",
+  "version": "v2.6.2",
+  "arch": "x86_64",
+  "salt": "f2e9f7"
+}
